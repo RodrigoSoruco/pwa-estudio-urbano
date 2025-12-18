@@ -1,0 +1,293 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Soruco Rodrigo - TP Final PWA</title>
+
+  <link rel="stylesheet" href="css/styles.css" />
+  <link rel="manifest" href="manifest.json" />
+  <meta name="theme-color" content="#060606" />
+</head>
+
+<body>
+  <header class="header">
+    <nav class="nav" aria-label="Navegación principal">
+      <a class="brand" href="#inicio">
+        <img src="img/isologo.svg" alt="Estudio Urbano — Dirección y Gestión de Obras" class="brand__logo" />
+      </a>
+
+      <button class="nav__toggle" type="button" aria-expanded="false" aria-controls="navMenu">
+        Menú
+      </button>
+
+      <div id="navMenu" class="nav__menu">
+        <a href="#inicio">Inicio</a>
+        <a href="#servicios">Servicios</a>
+        <a href="#estudio">El estudio</a>
+        <a href="#proyectos">Proyectos</a>
+        <a class="nav__cta" href="#contacto">Contacto</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <!-- 1) INICIO -->
+    <section id="inicio" class="section hero">
+      <h1 class="sr-only">Estudio Urbano — Dirección y Gestión de Obras</h1>
+
+      <div class="hero__bg" aria-hidden="true">
+        <img src="img/hero.jpg" alt="" />
+      </div>
+
+      <div class="container hero__content">
+        <div class="hero__copy">
+          <p class="kicker">Gerenciamiento y servicios técnicos para el ciclo de vida de proyectos arquitectónicos.</p>
+          <h2 class="hero__title">Dirección, gestión y seguimiento de obras con foco en calidad y plazos.</h2>
+          <p class="hero__text">
+            Acompañamos proyectos de arquitectura e ingeniería brindando información para la toma de decisiones estratégicas y un seguimiento continuo del servicio.
+          </p>
+
+          <div class="hero__actions">
+            <a class="btn btn--primary" href="#contacto">Pedir asesoramiento</a>
+            <a class="btn btn--ghost" href="#servicios">Ver servicios</a>
+          </div>
+
+          <ul class="hero__badges" aria-label="Diferenciales">
+            <li>Metodología orientada al comitente</li>
+            <li>Seguimiento y control</li>
+            <li>Enfoque en mejora continua</li>
+          </ul>
+        </div>
+
+        <aside class="hero__card" aria-label="Resumen">
+          <h3>Lo que hacemos</h3>
+          <p>Dirección de obras civiles e infraestructura, asesoramiento y gerenciamiento de inversiones y proyectos.</p>
+          <div class="hero__cardGrid">
+            <div class="miniStat">
+              <span class="miniStat__num">+25</span>
+              <span class="miniStat__label">años de trayectoria</span>
+            </div>
+            <div class="miniStat">
+              <span class="miniStat__num">Obras</span>
+              <span class="miniStat__label">públicas y privadas</span>
+            </div>
+          </div>
+          <p class="note">*Contenido adaptado a partir de la descripción institucional del sitio de referencia.</p>
+        </aside>
+      </div>
+    </section>
+
+    <!-- 2) SERVICIOS -->
+    <section id="servicios" class="section">
+      <div class="container section__head">
+        <h2>Servicios</h2>
+        <p>Soluciones profesionales para proyectos residenciales, institucionales, corporativos e industriales.</p>
+      </div>
+
+      <div class="container split">
+        <div class="split__media">
+          <img class="rounded" src="img/services.jpg" alt="Entorno urbano con obras en ejecución" loading="lazy" />
+        </div>
+
+        <div class="split__content">
+          <div class="cards">
+            <article class="card">
+              <h3>Dirección de obra</h3>
+              <p>Supervisión integral de la ejecución, coordinación de equipos, control de calidad y cumplimiento de hitos.</p>
+            </article>
+
+            <article class="card">
+              <h3>Gestión y seguimiento</h3>
+              <p>Planificación, control de plazos y avances, reportes y documentación para una trazabilidad clara.</p>
+            </article>
+
+            <article class="card">
+              <h3>Asesoramiento técnico</h3>
+              <p>Soporte en decisiones estratégicas, análisis de alternativas y acompañamiento continuo del comitente.</p>
+            </article>
+
+            <article class="card">
+              <h3>Proyectos de inversión</h3>
+              <p>Evaluación y gestión de proyectos, con foco en viabilidad, etapas, riesgos y optimización del resultado.</p>
+            </article>
+          </div>
+
+          <div class="callout">
+            <p>
+              Nuestro enfoque apunta a satisfacer necesidades del cliente mediante cumplimiento de plazos y mejora continua del sistema de gestión.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3) EL ESTUDIO -->
+    <section id="estudio" class="section section--alt">
+      <div class="container section__head">
+        <h2>El estudio</h2>
+        <p>Un equipo técnico interdisciplinario para minimizar riesgos en emprendimientos complejos.</p>
+      </div>
+
+      <div class="container cols">
+        <div class="cols__main">
+          <p>
+            Contamos con profesionales, especialistas y asesores externos que garantizan la calidad de los resultados.
+            Tercerizar la concreción de un proyecto ayuda a minimizar riesgos y permite sostener un acompañamiento continuo en cada instancia.
+          </p>
+          <p>
+            Trabajamos comprometidos con resultados y rentabilidad, en un marco de respeto por el entorno y el medioambiente.
+          </p>
+
+          <div class="pillRow" aria-label="Áreas">
+            <span class="pill">Arquitectura</span>
+            <span class="pill">Ingeniería</span>
+            <span class="pill">Gestión</span>
+            <span class="pill">Supervisión</span>
+          </div>
+        </div>
+
+        <aside class="cols__aside">
+          <div class="profileCard">
+            <img class="profileCard__img" src="img/studio.jpg" alt="Detalle arquitectónico" loading="lazy" />
+            <div class="profileCard__body">
+              <h3>Equipo técnico</h3>
+              <p>Organización, control y coordinación para el ciclo completo del proyecto.</p>
+              <ul class="list">
+                <li>Dirección y gestión</li>
+                <li>Control de avances</li>
+                <li>Documentación y reportes</li>
+              </ul>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- 4) PROYECTOS / EXPERIENCIA -->
+    <section id="proyectos" class="section">
+      <div class="container section__head">
+        <h2>Proyectos / Experiencia</h2>
+        <p>Ejemplos de obras y proyectos (basados en referencias del rubro y casos típicos del portafolio).</p>
+      </div>
+
+      <div class="container projects">
+        <article class="project">
+          <div class="project__tag">Infraestructura</div>
+          <h3>Puerto de Frutos — Refacción y ampliación</h3>
+          <p>Intervención urbana con mejoras de acceso y plaza. Coordinación de contratistas y seguimiento de ejecución.</p>
+          <ul class="meta">
+            <li><strong>Enfoque:</strong> control de avances y calidad</li>
+            <li><strong>Entrega:</strong> documentación y reportes</li>
+          </ul>
+        </article>
+
+        <article class="project">
+          <div class="project__tag">Desarrollo urbanístico</div>
+          <h3>PROCREAR — Ituzaingó</h3>
+          <p>Dirección y seguimiento de obra para un conjunto habitacional con infraestructura de servicios.</p>
+          <ul class="meta">
+            <li><strong>Enfoque:</strong> plazos y coordinación</li>
+            <li><strong>Entrega:</strong> trazabilidad de hitos</li>
+          </ul>
+        </article>
+
+        <article class="project">
+          <div class="project__tag">Institucional</div>
+          <h3>Remodelaciones y acondicionamientos</h3>
+          <p>Gestión de obras en entornos operativos: planificación por etapas, coordinación y control de calidad.</p>
+          <ul class="meta">
+            <li><strong>Enfoque:</strong> minimizar riesgos</li>
+            <li><strong>Entrega:</strong> seguimiento continuo</li>
+          </ul>
+        </article>
+
+        <article class="project">
+          <div class="project__tag">Vivienda</div>
+          <h3>Vivienda unifamiliar + estudio</h3>
+          <p>Dirección técnica, control de documentación y supervisión de ejecución en obra tradicional racionalizada.</p>
+          <ul class="meta">
+            <li><strong>Enfoque:</strong> calidad y detalles</li>
+            <li><strong>Entrega:</strong> control de etapas</li>
+          </ul>
+        </article>
+      </div>
+
+      <div class="container notice">
+        <p>
+          Nota: estos casos son ejemplos “creíbles” y se presentan como experiencia tipo. Podés reemplazarlos por tus obras reales si lo necesitás.
+        </p>
+      </div>
+    </section>
+
+    <!-- 5) CONTACTO -->
+    <section id="contacto" class="section section--alt">
+      <div class="container section__head">
+        <h2>Contacto</h2>
+        <p>Envianos tu mensaje y coordinamos una llamada o visita a obra.</p>
+      </div>
+
+      <div class="container contact">
+        <form id="contactForm" class="form" novalidate>
+          <div class="field">
+            <label for="nombre">Nombre</label>
+            <input id="nombre" name="nombre" type="text" autocomplete="name" required />
+            <small class="error" data-error-for="nombre"></small>
+          </div>
+
+          <div class="field">
+            <label for="email">Email</label>
+            <input id="email" name="email" type="email" autocomplete="email" required />
+            <small class="error" data-error-for="email"></small>
+          </div>
+
+          <div class="field">
+            <label for="telefono">Teléfono (opcional)</label>
+            <input id="telefono" name="telefono" type="tel" autocomplete="tel" inputmode="tel" />
+          </div>
+
+          <div class="field">
+            <label for="mensaje">Mensaje</label>
+            <textarea id="mensaje" name="mensaje" rows="5" required></textarea>
+            <small class="error" data-error-for="mensaje"></small>
+          </div>
+
+          <button class="btn btn--primary" type="submit">Enviar email</button>
+          <p class="form__hint">
+            Al enviar, se abrirá tu app de correo para enviar el mensaje a <strong>info@mgobras.com.ar</strong>.
+          </p>
+        </form>
+
+        <aside class="contact__info" aria-label="Información de contacto">
+          <div class="infoCard">
+            <h3>Información</h3>
+            <p><strong>Mail:</strong> info@mgobras.com.ar</p>
+            <p><strong>Áreas:</strong> dirección de obra, gestión, asesoramiento, proyectos de inversión.</p>
+            <p class="note">Este TP es una demo académica (PWA instalable).</p>
+          </div>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__grid">
+      <div class="footer__brand">
+        <img src="img/isologo.svg" alt="Estudio Urbano" class="footer__logo" />
+        <p class="footer__small">PWA — Landing de una sola página (TP Final).</p>
+      </div>
+
+      <div class="footer__student">
+        <img class="footer__photo" src="img/foto-alumno.jpg" alt="Foto del alumno" />
+        <div>
+          <p><strong>Alumno:</strong> Soruco Rodrigo</p>
+          <p><strong>Materia:</strong> Maquetado y Desarrollo Web</p>
+          <p><strong>Carácter:</strong> FINAL</p>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/app.js" defer></script>
+</body>
+</html>
